@@ -5,6 +5,7 @@
 
 **Tim:**
 * Erik Kranjec
+* Mila Podrug
 * Tena Osredečki
 * Darian Begović
 * Karlo Mezdić
