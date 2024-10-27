@@ -1,3 +1,0 @@
-Funkcijski zahtjevi# 
-
-Ostali zahtjevi# 
