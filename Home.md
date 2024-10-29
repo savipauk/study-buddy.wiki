@@ -3,7 +3,7 @@
 ## Fakultet elektrotehnike i računarstva
 
 # StudyBuddy
-**Grupa:** <G12.2>
+**Grupa:** <TG12.2>
 
 **Tim:**
 * Erik Kranjec
