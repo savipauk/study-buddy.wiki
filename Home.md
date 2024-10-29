@@ -1,6 +1,8 @@
 # Programsko inženjerstvo ak. godina 2024/2025
-# StudyBuddy
+## Sveučilište u Zagrebu
+## Fakultet elektrotehnike i računarstva
 
+# StudyBuddy
 **Grupa:** <G12.2>
 
 **Tim:**
@@ -15,4 +17,4 @@
 **Nastavnik: Vlado Sruk**
 
 ***
-
+Naziv tima: StuddyBuddy
