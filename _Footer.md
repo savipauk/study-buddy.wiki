@@ -1,1 +1,1 @@
-Naziv tima: StuddyBuddy
+Naziv tima: StudyBuddy
