@@ -17,4 +17,7 @@
 **Nastavnik: Vlado Sruk**
 
 ***
-Naziv tima: StuddyBuddy
+> **Naziv tima: StuddyBuddy**
+
+
+
