@@ -10,4 +10,6 @@
 | 0.8  | Dijagram baze podataka i opisi tablica baze podataka | Ella Grković | 9.11.2024 |
 | 0.9  | Sekvencijski dijagrami | Ella Grković | 10. i 11.11.2024 |
 | 0.10 | Završni ispravci opisa obrazaca uporabe | Tena Osredečki | 12.11.2024 |
+| 0.11 | Dodan opis sekvencijskih dijagrama | Ella Grković | 14.11.2024 |
+| 0.12 | Završni ispravci opisa arhitekture sustava | Ella Grković | 15.11.2024 |
 
