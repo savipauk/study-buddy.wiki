@@ -50,6 +50,10 @@ _kontinuirano osvježavanje_
 * Datum: 9. siječnja 2024.
 * Prisustvovali: T. Osredečki, M. Podrug, D. Begović, E. Grković, E. Kranjec, K. Mezdić, A. Kic
 * Teme sastanka:
+> * komentiranje i određivanje finalnih ciljeva i mogućnosti
+> * podjela završnih zadataka
+> * međusobno objašnjavanje koda
+
 
 
 # Plan rada
@@ -74,13 +78,13 @@ Dijagram stanja                 |      |     |     |     |     |     |    |
 Dijagram aktivnosti             |      |     |     |     |     |     |    |
 Dijagram komponenti             |      |     |     |     |     |     |    |
 Korištene tehnologije i alati   |      |     |     |     |     |     |    |
-Ispitivanje programskog rješenja|      |     |     |     |     | 0.5 | 1  |
+Ispitivanje programskog rješenja|      |     |     |     | 10  | 0.5 | 1  |
 Dijagram razmještaja            |      |     |     |     |     |     |    |
 Upute za puštanje u pogon       |      |     |     |     |     |     | 1  |
 Dnevnik sastajanja              |      |     |     |     |0.5  |     |    |
 Zaključak i budući rad          |      |     |     |     |     |     |    |
 Popis literature                |      |     |     |     |     |     |    |
-Backend                         |      | 18  |  5  |     | 50  |     | 15 |
+Backend                         |      | 18  |  5  |     | 60  |     | 15 |
 Frontend                        |      |     |     |     |     |  22 | 12 |
 Puštanje u pogon                |      |     |     |     |     |     | 10 |
 Učenje programskih alata        |   2  |  3  |  5  |  7  |  8  |  6  | 2  |
