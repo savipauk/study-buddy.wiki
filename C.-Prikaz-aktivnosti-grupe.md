@@ -85,7 +85,7 @@ Dnevnik sastajanja              |      |     |     |     |0.5  |     |    |
 Zaključak i budući rad          |      |     |     |     |     |     |    |
 Popis literature                |      |     |     |     |     |     |    |
 Backend                         |      | 18  |  5  |     | 60  |     | 15 |
-Frontend                        |      |     |     |     |     |  22 | 12 |
+Frontend                        |      |     |     |     |     |  70 | 12 |
 Puštanje u pogon                |      |     |     |     |     |     | 10 |
 Učenje programskih alata        |   2  |  3  |  5  |  7  |  8  |  6  | 2  |
 
