@@ -74,8 +74,8 @@ Opis ostalih zahtjeva           |   1  |  1  |  1  |  1  |  2  | 1   | 1  |
 Arhitektura i dizajn sustava    |      |     |     |  12 |     |     | 1  |
 Baza podataka                   |      | 15  |  5  |  2  |     |     | 1  |
 Dijagram razreda                | 1.5  |     |     |     | 0.5 |     |    |
-Dijagram stanja                 |      |     |     |     |     |     |    |
-Dijagram aktivnosti             |      |     |     |     |     |     |    |
+Dijagram stanja                 |  4   |     |     |     |     |     |    |
+Dijagram aktivnosti             |  4   |     |     |     |     |     |    |
 Dijagram komponenti             |      |     |     |     |     |     |    |
 Korištene tehnologije i alati   |      |     |     |     |     |     |    |
 Ispitivanje programskog rješenja|      |     |     |     | 10  | 0.5 | 1  |
@@ -85,9 +85,9 @@ Dnevnik sastajanja              |      |     |     |     |0.5  |     |    |
 Zaključak i budući rad          |      |     |     |     |     |     |    |
 Popis literature                |      |     |     |     |     |     |    |
 Backend                         |      | 18  |  5  |     | 60  |     | 15 |
-Frontend                        |      |     |     |     |     |  70 | 12 |
+Frontend                        |   2  |     |     |     |     |  70 | 12 |
 Puštanje u pogon                |      |     |     |     |     |     | 10 |
-Učenje programskih alata        |   2  |  3  |  5  |  7  |  8  |  6  | 2  |
+Učenje programskih alata        |   3  |  3  |  5  |  7  |  8  |  6  | 2  |
 
 # Dijagram pregleda promjena
 
