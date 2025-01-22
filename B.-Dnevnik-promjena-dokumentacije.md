@@ -12,4 +12,15 @@
 | 0.10 | Završni ispravci opisa obrazaca uporabe | Tena Osredečki | 12.11.2024 |
 | 0.11 | Dodan opis sekvencijskih dijagrama | Ella Grković | 14.11.2024 |
 | 0.12 | Završni ispravci opisa arhitekture sustava | Ella Grković | 15.11.2024 |
-
+| 0.13 | Dijagram razreda | Tena Osredečki | 15.11.2024 |
+| 0.14 | Opis dijagrama razreda | Anamarija Kic | 15.11.2024 |
+| 0.15 | Ispitivanje programskog rješenja | Anamarija Kic | 15.1.2025 |
+| 0.16 | Dijagram razmještaja i opis | Darian Begović | 16.1.2025 |
+| 0.17 | Općeniti opis dinamičkog ponašanja aplikacije | Tena Osredečki | 17.1.2025 |
+| 0.19 | Uređivanje popisa literature | Mila Podrug | 20.1.2025 |
+| 0.20 | Raspis zaključka projekta | Mila Podrug | 20.1.2025 |
+| 0.21 | Dijagrami aktivnosti i opisi dijagrama | Tena Osredečki | 21.1.2025 |
+| 0.22 | Dijagram stanja i opis | Tena Osredečki | 22.1.2025 |
+| 0.23 | Upute za puštanje u pogon | Erik Kranjec | 22.1.2025 |
+| 0.24 | Opisi tehnologija za implementaciju aplikacije | Mila Podrug | 22.1.2025 |
+| 0.25 | Kompletan opis arhitekture komponenata i razmještaja, dijagram komponenata | Mila Podrug | 22.1.2025 |
