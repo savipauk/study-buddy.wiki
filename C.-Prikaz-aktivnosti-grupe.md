@@ -83,7 +83,7 @@ Upute za puštanje u pogon       |      |     |     |     |     |     | 1  |
 Dnevnik sastajanja              |      |     |     |     |0.5  |     |    |
 Zaključak i budući rad          |      |     |     |     |     |     |    |
 Popis literature                |      |     |     |     |     |     |    |
-Backend                         |      | 18  |  5  |     | 60  |     | 15 |
+Backend                         |      | 18  |  5  |     | 70  |     | 15 |
 Frontend                        |   2  |     |     |  50 |     |  70 | 12 |
 Puštanje u pogon                |      |     |     |     |     |     | 10 |
 Učenje programskih alata        |   3  |  3  |  5  |  7  |  8  |  6  | 2  |
