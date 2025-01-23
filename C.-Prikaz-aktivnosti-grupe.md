@@ -77,7 +77,7 @@ Dijagram stanja                 |  4   |     |     |     |     |     |    |
 Dijagram aktivnosti             |  4   |     |     |     |     |     |    |
 Dijagram komponenti             |      |     |     |     |     |     |    |
 Korištene tehnologije i alati   |      |     |     |     |     |     |    |
-Ispitivanje programskog rješenja|      |     |     |     | 10  | 0.5 | 1  |
+Ispitivanje programskog rješenja|      |     |     |     | 20  | 0.5 | 1  |
 Dijagram razmještaja            |      |     |     |     |     |     |    |
 Upute za puštanje u pogon       |      |     |     |     |     |     | 1  |
 Dnevnik sastajanja              |      |     |     |     |0.5  |     |    |
