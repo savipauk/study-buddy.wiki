@@ -56,8 +56,6 @@
 
 
 
-# Plan rada
-
 # Tablica aktivnosti
 _napomena: u upravljanje projektom naveli smo i vrijeme provedeno na sastancima_
 
@@ -84,7 +82,7 @@ Dnevnik sastajanja              |      |     |     |     |0.5  |     |    |
 Zaključak i budući rad          |      |     |     |     |     |     |    |
 Popis literature                |      |     |     |     |     |     |    |
 Backend                         |      | 18  |  5  |     | 70  |     | 15 |
-Frontend                        |   2  |     |     |  50 |     |  70 | 12 |
+Frontend                        |   2  |     |     |  50 |     | 100 | 12 |
 Puštanje u pogon                |      |     |     |     |     |     | 10 |
 Učenje programskih alata        |   3  |  3  |  5  |  7  |  8  |  6  | 2  |
   
