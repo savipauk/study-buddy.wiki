@@ -72,7 +72,7 @@ Dijagrami obrazaca              |  5   |     |     |     |     |     |    |
 Sekvencijski dijagrami          |      |     |     |  5  |     |     |    |
 Opis ostalih zahtjeva           |   1  |  1  |  1  |  1  |  2  | 1   | 1  |
 Arhitektura i dizajn sustava    |      |     |     |  12 |     |     | 1  |
-Baza podataka                   |      | 15  |  5  |  2  |     |     | 1  |
+Baza podataka                   |      | 15  |  5  | 2.5 |     |     | 1  |
 Dijagram razreda                | 1.5  |     |     |     | 0.5 |     |    |
 Dijagram stanja                 |  4   |     |     |     |     |     |    |
 Dijagram aktivnosti             |  4   |     |     |     |     |     |    |
@@ -86,7 +86,7 @@ Zaključak i budući rad          |      |     |     |     |     |     |    |
 Popis literature                |      |     |     |     |     |     |    |
 Backend                         |      | 18  |  5  |     | 60  |     | 15 |
 Frontend                        |   2  |     |     |     |     |  70 | 12 |
-Puštanje u pogon                |      |     |     |     |     |     | 10 |
+Puštanje u pogon                |      |     |     | 50  |     |     | 10 |
 Učenje programskih alata        |   3  |  3  |  5  |  7  |  8  |  6  | 2  |
 
 # Dijagram pregleda promjena
