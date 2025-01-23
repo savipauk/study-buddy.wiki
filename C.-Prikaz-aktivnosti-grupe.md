@@ -1,5 +1,5 @@
-# Dnevnik sastajanja 
-_kontinuirano osvježavanje_
+# Dnevnik sastajanja  
+  
 1. sastanak
 * Datum: 15. listopada 2024.
 * Prisustvovali: T. Osredečki, M. Podrug, D. Begović, E. Grković, E. Kranjec, K. Mezdić, A. Kic
@@ -11,7 +11,7 @@ _kontinuirano osvježavanje_
 > * postavljanje GitHuba
 > * uspostavljena Discord grupa svih članova
 > * uspostavljena WhatsApp grupa svih članova
-
+  
 2. sastanak
 * Datum: 22. listopada 2024.
 * Prisustvovali: T. Osredečki, M. Podrug, D. Begović, E. Grković, E. Kranjec, K. Mezdić, A. Kic
@@ -20,7 +20,7 @@ _kontinuirano osvježavanje_
 > * određivanje funkcijskih i nefunckijskih zahtjeva
 > * početna vizualizacija izgleda aplikacije
 > * raspodjela novih zadataka
-
+  
 3. sastanak
 * Datum: 28. listopada 2024.
 * Prisustvovali: T. Osredečki, M. Podrug, D. Begović, E. Grković, E. Kranjec, K. Mezdić, A. Kic
@@ -28,7 +28,7 @@ _kontinuirano osvježavanje_
 > * razrada daljnjih zadataka dokumentacije - tablica (ne)funkcionalnih zahtjeva, crtanje UML dijagrama
 > * početak pisanja koda frontenda i backenda
 > * raspodjela novih zadataka
-
+  
 4. sastanak
 * Datum: 6. studenog 2024.
 * Prisustvovali: T. Osredečki, M. Podrug, D. Begović, E. Grković, E. Kranjec, K. Mezdić, A. Kic
@@ -37,7 +37,7 @@ _kontinuirano osvježavanje_
 > * povezivanje baze podataka sa programom
 > * implementacija Oauth-a u projekt
 > * raspodjela novih zadataka
-
+  
 5. sastanak
 * Datum: 13. prosinca 2024.
 * Prisustvovali: T. Osredečki, M. Podrug, D. Begović, E. Grković, E. Kranjec, K. Mezdić, A. Kic
@@ -45,7 +45,7 @@ _kontinuirano osvježavanje_
 > * retrospekcija na aktivnosti prvog ciklusa
 > * raspodjela novih zadataka
 > * početak kreiranja StuddyGrupa u aplikaciji
-
+  
 6. sastanak
 * Datum: 9. siječnja 2024.
 * Prisustvovali: T. Osredečki, M. Podrug, D. Begović, E. Grković, E. Kranjec, K. Mezdić, A. Kic
@@ -59,7 +59,6 @@ _kontinuirano osvježavanje_
 # Plan rada
 
 # Tablica aktivnosti
-_Kontinuirano osvježavanje_
 _napomena: u upravljanje projektom naveli smo i vrijeme provedeno na sastancima_
 
 | aktivnost                     | T.O. | M.P.| D.B.| E.G.| A.K.| K.M.| E.K|
@@ -88,8 +87,8 @@ Backend                         |      | 18  |  5  |     | 60  |     | 15 |
 Frontend                        |   2  |     |     |  50 |     |  70 | 12 |
 Puštanje u pogon                |      |     |     |     |     |     | 10 |
 Učenje programskih alata        |   3  |  3  |  5  |  7  |  8  |  6  | 2  |
-
+  
 # Dijagram pregleda promjena
 ![Commits over time](https://github.com/user-attachments/assets/1934eb2f-d081-4ac3-9874-ec5fb3f2a62f)
-
+  
 # Ključni izazovi i rješenja
