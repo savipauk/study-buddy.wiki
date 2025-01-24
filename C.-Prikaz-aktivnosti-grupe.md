@@ -62,7 +62,7 @@ _napomena: u upravljanje projektom naveli smo i vrijeme provedeno na sastancima_
 | aktivnost                     | T.O. | M.P.| D.B.| E.G.| A.K.| K.M.| E.K|
 |-----------                    |------|-----|-----|-----|-----|-----|----|
 | Upravljanje projektom         |  7   |  7  |  7  |  7  |  7  |  7  | 7  |
-Opis projektnog zadatka         |      |     |     |     |  5  |     |    |
+Opis projektnog zadatka         |   1  |     |     |     |  5  |     |    |
 Funkcionalni zahtjevi           |  2   |  2  |  2  |  2  |  4  |  2  | 2  |
 Opis pojedinih obrazaca         |  10  |  10 |     |  2  |     |     |    |
 Dijagrami obrazaca              |  5   |     |     |     |     |     |    |
