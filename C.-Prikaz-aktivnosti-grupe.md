@@ -62,26 +62,26 @@ _napomena: u upravljanje projektom naveli smo i vrijeme provedeno na sastancima_
 | aktivnost                     | T.O. | M.P.| D.B.| E.G.| A.K.| K.M.| E.K|
 |-----------                    |------|-----|-----|-----|-----|-----|----|
 | Upravljanje projektom         |  7   |  7  |  7  |  7  |  7  |  7  | 7  |
-Opis projektnog zadatka         |   1  |     |     |     |  5  |     |    |
+Opis projektnog zadatka         |   1  |  1  |     |     |  5  |     |    |
 Funkcionalni zahtjevi           |  2   |  2  |  2  |  2  |  4  |  2  | 2  |
 Opis pojedinih obrazaca         |  10  |  10 |     |  2  |     |     |    |
 Dijagrami obrazaca              |  5   |     |     |     |     |     |    |
 Sekvencijski dijagrami          |      |     |     |  5  |     |     |    |
 Opis ostalih zahtjeva           |   1  |  1  |  1  |  1  |  2  | 1   | 1  |
-Arhitektura i dizajn sustava    |      |     |     |  12 |     |     | 1  |
+Arhitektura i dizajn sustava    |      |  2  |     |  12 |     |     | 1  |
 Baza podataka                   |      | 15  |  5  | 2.5 |     |     | 1  |
 Dijagram razreda                | 1.5  |     |     |     | 0.5 |     |    |
 Dijagram stanja                 |  4   |     |     |     |     |     |    |
 Dijagram aktivnosti             |  4   |     |     |     |     |     |    |
-Dijagram komponenti             |      |     |     |     |     |     |    |
-Korištene tehnologije i alati   |      |     |     |     |     |     |    |
+Dijagram komponenti             |      |  5  |     |     |     |     |    |
+Korištene tehnologije i alati   |      |  2  |     |     |     |     |    |
 Ispitivanje programskog rješenja|      |     |     |     | 20  | 0.5 | 1  |
-Dijagram razmještaja            |      |     |     |     |     |     |    |
+Dijagram razmještaja            |      |     |  3  |     |     |     |    |
 Upute za puštanje u pogon       |      |     |     |     |     |     | 1  |
 Dnevnik sastajanja              |      |     |     |     |0.5  |     |    |
-Zaključak i budući rad          |      |     |     |     |     |     |    |
-Popis literature                |      |     |     |     |     |     |    |
-Backend                         |      | 18  |  5  |     | 70  |     | 15 |
+Zaključak i budući rad          |      |  2  |     |     |     |     |    |
+Popis literature                |      |  1  |     |     |     |     |    |
+Backend                         |      |  22 |  5  |     | 70  |     | 15 |
 Frontend                        |   2  |     |     |  50 |     | 100 | 12 |
 Puštanje u pogon                |      |     |     |     |     |     | 10 |
 Učenje programskih alata        |   3  |  3  |  5  |  7  |  8  |  6  | 2  |
