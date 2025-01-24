@@ -54,6 +54,10 @@
 > * podjela završnih zadataka
 > * međusobno objašnjavanje koda
 
+# Plan rada  
+Za lakše upravljanje zadacima, koristili smo aplikaciju Trello.
+![Snimka zaslona 2025-01-24 215454](https://github.com/user-attachments/assets/41aef517-8bc3-4886-a912-416d5af5e9f5)  
+
 
 
 # Tablica aktivnosti
@@ -87,7 +91,7 @@ Puštanje u pogon                |      |     |     |     |     |     | 10 |
 Učenje programskih alata        |   3  |  3  |  5  |  7  |  8  |  6  | 2  |
   
 # Dijagram pregleda promjena
-![Commits over time](https://github.com/user-attachments/assets/1934eb2f-d081-4ac3-9874-ec5fb3f2a62f)
+![Commits over time](https://github.com/user-attachments/assets/1934eb2f-d081-4ac3-9874-ec5fb3f2a62f)  
   
 # Ključni izazovi i rješenja
 ## Opis izazova
