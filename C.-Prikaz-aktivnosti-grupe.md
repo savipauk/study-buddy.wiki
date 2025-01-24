@@ -57,7 +57,9 @@
 # Plan rada  
 Za lakše upravljanje zadacima, koristili smo aplikaciju Trello.  
   
-![Snimka zaslona 2025-01-24 215454](https://github.com/user-attachments/assets/41aef517-8bc3-4886-a912-416d5af5e9f5)  
+ 
+![trello](https://github.com/user-attachments/assets/135e4254-0d28-4b1d-b8e9-05898a0894ac)
+
 
 
 
