@@ -90,3 +90,10 @@ Učenje programskih alata        |   3  |  3  |  5  |  7  |  8  |  6  | 2  |
 ![Commits over time](https://github.com/user-attachments/assets/1934eb2f-d081-4ac3-9874-ec5fb3f2a62f)
   
 # Ključni izazovi i rješenja
+## Opis izazova
+
+Tijekom projekta suočili smo se s kašnjenjem u razvoju, nedovoljno komunikacije i malim iskustvom. Problemi su se postepeno smanjivali s vremenom, pogotovo nakon uspostave dobre dinamike tima. Najveći izazov na početku bio je učenje alata, stoga je 2. ciklus bio osjetno lakši. Trebali smo imati više sastanaka uživo, što bi nam olakšalo pri raspoređivanju zadataka, sklapanju daljnjih dogovora i idejnom razvoju aplikacije. 
+
+## Rješenja
+
+Izazove koji su nas snašli rješavali smo korak po korak, uz konstantno učenje alata i razradu dokumentacije. Stekli smo iskustvo rada u timu, što je bilo ključno u završnim fazama izrade aplikacije. Bilo je ključno upoznati članove tima ponaosob kako bi se što bolje poticali na rad i razvili kvalitetnu komunikaciju. Puno su nam pomogle aplikacije poput Discord-a i Trello-a, pomoću kojih smo održavali česte sastanke te rasprave o kodu i daljnjim fazama rada na aplikaciji.
