@@ -34,7 +34,7 @@
 * Prisustvovali: T. Osredečki, M. Podrug, D. Begović, E. Grković, E. Kranjec, K. Mezdić, A. Kic
 * Teme sastanka:
 > * razrada daljnjih zadataka dokumentacije - crtanje sekvencijskog dijagrama, završna razrada opisa projektnog zadatka, rad opisa baze podataka
-> * povezivanje baze podataka sa programom
+> * povezivanje baze podataka s programom
 > * implementacija Oauth-a u projekt
 > * raspodjela novih zadataka
   
