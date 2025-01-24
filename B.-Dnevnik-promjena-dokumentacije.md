@@ -24,3 +24,4 @@
 | 0.23 | Upute za puštanje u pogon | Erik Kranjec | 22.1.2025 |
 | 0.24 | Opisi tehnologija za implementaciju aplikacije | Mila Podrug | 22.1.2025 |
 | 0.25 | Kompletan opis arhitekture komponenata i razmještaja, dijagram komponenata | Mila Podrug | 22.1.2025 |
+| 0.26 | Završni ispravci opisa baze podataka | Ella Grković | 24.1.2025 |
